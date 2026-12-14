@@ -22,4 +22,4 @@ export default function TombolHapus({ id, nama, aksiHapus }) {
       {state.galat && <span className="galat">{state.galat}</span>}
     </form>
   );
-}
+} 
